@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>manaverse — Manvendra Singh Sisodia | Filmmaker &amp; Cinematographer</title>
+  <meta name="description" content="Minimal cinematographer portfolio and 2021–2026 showreel of Manvendra Singh Sisodia (manaverse) — Filmmaker, VFX Compositor, and Photographer based in Bhopal, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Minimal Fixed Header -->
+  <header class="site-header" id="header">
+    <a href="#top" class="brand" aria-label="manaverse home">
+      <img src="assets/manaverse_logo.png" alt="manaverse" />
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#reel">Showreel</a>
+      <a href="#work">Selected Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- Hero / Minimal Cinema Showreel -->
+    <section class="hero" id="reel">
+      <div class="hero-meta">
+        <span class="index-label">SHOWREEL &middot; PRE TO POST &middot; 2021 &mdash; 2026</span>
+        <span class="index-label">00:45 &middot; 2.39:1 &middot; 24 FPS</span>
+      </div>
+
+      <div class="reel-frame" id="reelFrame">
+        <video
+          id="showreelVideo"
+          src="assets/manaverse_showreel_2026.mp4"
+          poster="assets/stills/bugatti_rear_wide.jpg"
+          preload="metadata"
+          playsinline
+        ></video>
+        <button class="reel-play-overlay" id="reelPlayBtn" aria-label="Play Showreel">
+          <span class="play-ring">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M8 5.5v13l10-6.5-10-6.5z" />
+            </svg>
+          </span>
+          <span class="play-caption">PLAY SHOWREEL</span>
+        </button>
+        <div class="reel-controls" id="reelControls">
+          <button id="ctrlToggle" aria-label="Play or Pause">PAUSE</button>
+          <div class="progress-track" id="progressTrack" role="slider" aria-label="Seek timeline" tabindex="0">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <span class="ctrl-time" id="ctrlTime">00:00 / 00:45</span>
+          <button id="ctrlMute" aria-label="Toggle Mute">MUTE</button>
+          <button id="ctrlFull" aria-label="Fullscreen">FULL</button>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <div class="hero-title-block">
+          <h1>Manvendra Singh Sisodia</h1>
+          <p class="hero-role">Filmmaker &nbsp;&middot;&nbsp; VFX Compositor &nbsp;&middot;&nbsp; Photographer</p>
+        </div>
+        <div class="hero-side">
+          <p class="hero-summary">Five years shaping restrained, atmospheric cinema — from documentary landscapes and commercial reels to 3D worlds, VFX pipelines, and stop-motion craft.</p>
+          <div class="hero-actions">
+            <a class="btn-ghost" href="assets/manaverse_showreel_2026.mp4" download>Download Reel (MP4)</a>
+            <a class="btn-link" href="https://www.instagram.com/manaverse77" target="_blank" rel="noopener">Instagram @manaverse77 &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiet Stats Ribbon -->
+    <section class="metrics" aria-label="Career overview">
+      <div class="metric">
+        <span class="metric-num">05</span>
+        <span class="metric-lbl">Years in Film &amp; Visual Media</span>
+      </div>
+      <div class="metric">
+        <span class="metric-num">2026</span>
+        <span class="metric-lbl">Gold Medalist &middot; B.F.A. Animation</span>
+      </div>
+      <div class="metric">
+        <span class="metric-num">24 FPS</span>
+        <span class="metric-lbl">International Awards &middot; Director</span>
+      </div>
+      <div class="metric">
+        <span class="metric-num">MP Tourism</span>
+        <span class="metric-lbl">Featured &middot; World Photography Day</span>
+      </div>
+    </section>
+
+    <!-- Selected Work Gallery -->
+    <section class="work" id="work">
+      <div class="section-head">
+        <div>
+          <span class="index-label">ARCHIVE &middot; 2020 &mdash; 2026</span>
+          <h2>Selected Work</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="cinematography" role="tab">Cinematography</button>
+          <button class="filter-btn" data-filter="commercial" role="tab">Automotive &amp; Events</button>
+          <button class="filter-btn" data-filter="3d" role="tab">3D &amp; VFX</button>
+          <button class="filter-btn" data-filter="animation" role="tab">Animation &amp; Art</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <!-- 01 MahaKumbh (Wide Hero Card) -->
+        <article class="project-card wide" data-cat="cinematography" data-project="mahakumbh">
+          <div class="thumb aspect-scope">
+            <img src="assets/stills/mahakumbh_temple.jpg" alt="MahaKumbh 2025 illuminated temple at night" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">01</span>
+              <h3>MahaKumbh 2025</h3>
+            </div>
+            <span class="card-cat">Documentary &middot; Cinematography &middot; 2.39:1</span>
+          </div>
+        </article>
+
+        <!-- 02 Bugatti Teaser (Triptych) -->
+        <article class="project-card" data-cat="commercial" data-project="bugatti">
+          <div class="thumb triptych">
+            <img src="assets/stills/bugatti_flare.jpg" alt="Bugatti teaser rear sunset flare" loading="lazy" />
+            <img src="assets/stills/bugatti_front.jpg" alt="Bugatti teaser front 16 shot" loading="lazy" />
+            <img src="assets/stills/bugatti_road.jpg" alt="Bugatti teaser curving forest road" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">02</span>
+              <h3>Bugatti Teaser</h3>
+            </div>
+            <span class="card-cat">Automotive &middot; Edit &amp; Grade &middot; 9:16</span>
+          </div>
+        </article>
+
+        <!-- 03 3D Sci-Fi Colony Environments -->
+        <article class="project-card" data-cat="3d" data-project="colony">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/envi_bridge.jpg" alt="3D sci-fi orbital bridge environment" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">03</span>
+              <h3>Orbital Outpost</h3>
+            </div>
+            <span class="card-cat">3D Environment &middot; Modeling &amp; Lighting</span>
+          </div>
+        </article>
+
+        <!-- 04 Bhopal Creator Summit (Triptych / Diptych) -->
+        <article class="project-card" data-cat="commercial" data-project="bcs">
+          <div class="thumb diptych">
+            <img src="assets/stills/bcs_stage.jpg" alt="Bhopal Creator Summit stage blue light" loading="lazy" />
+            <img src="assets/stills/bcs_neon.jpg" alt="Bhopal Creator Summit neon VFX crowd" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">04</span>
+              <h3>Bhopal Creator Summit 25</h3>
+            </div>
+            <span class="card-cat">Event Film &middot; VFX Artist</span>
+          </div>
+        </article>
+
+        <!-- 05 4K Anamorphic Background Painting -->
+        <article class="project-card wide" data-cat="animation" data-project="bgpaint">
+          <div class="thumb aspect-scope">
+            <img src="assets/stills/bg_paint.jpg" alt="4K anamorphic digital environment painting" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">05</span>
+              <h3>Midnight Workshop &mdash; Matte Paint</h3>
+            </div>
+            <span class="card-cat">Concept Art &middot; 4K 2.39:1</span>
+          </div>
+        </article>
+
+        <!-- 06 Making Of The Sweet Escape (VFX Breakdown) -->
+        <article class="project-card" data-cat="3d" data-project="breakdown">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/vfx_nuke.jpg" alt="Nuke compositing node tree breakdown" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">06</span>
+              <h3>The Sweet Escape &mdash; Breakdown</h3>
+            </div>
+            <span class="card-cat">Maya &middot; Nuke Compositing &middot; VFX</span>
+          </div>
+        </article>
+
+        <!-- 07 A Sweet Escape (Short Film) -->
+        <article class="project-card" data-cat="animation" data-project="sweetescape">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/sweet_escape_world.jpg" alt="A Sweet Escape 3D animated short film" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">07</span>
+              <h3>A Sweet Escape</h3>
+            </div>
+            <span class="card-cat">3D Animated Short &middot; Director &amp; Comp</span>
+          </div>
+        </article>
+
+        <!-- 08 Leica Reel Space -->
+        <article class="project-card" data-cat="animation" data-project="leicareel">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/leica_space.jpg" alt="Sci-fi animatic floating astronaut" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">08</span>
+              <h3>Space Odyssey &mdash; Leica Reel</h3>
+            </div>
+            <span class="card-cat">Animatic &middot; Storyboard &middot; Sci-Fi</span>
+          </div>
+        </article>
+
+        <!-- 09 Stop Motion Race -->
+        <article class="project-card" data-cat="animation" data-project="stopmotion">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/stopmotion_race.jpg" alt="Claymation stop-motion Race film" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">09</span>
+              <h3>Race &mdash; Stop Motion</h3>
+            </div>
+            <span class="card-cat">Claymation &middot; Practical Set &amp; Lighting</span>
+          </div>
+        </article>
+
+        <!-- 10 Lighting Study & Character Art -->
+        <article class="project-card" data-cat="3d" data-project="lighting">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/lighting_desk.jpg" alt="Warm 3D desk lighting study" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">10</span>
+              <h3>Study in Warm Light</h3>
+            </div>
+            <span class="card-cat">Look Dev &middot; Lighting &amp; Texturing</span>
+          </div>
+        </article>
+
+        <!-- 11 Bhopal Cliff VFX -->
+        <article class="project-card" data-cat="3d" data-project="shivvfx">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/shiv_vfx.jpg" alt="Bhopal overlook VFX compositing shot" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">11</span>
+              <h3>My Vision, My Lens &mdash; VFX</h3>
+            </div>
+            <span class="card-cat">Live-Action VFX &middot; Clean Plate &amp; Comp</span>
+          </div>
+        </article>
+
+        <!-- 12 Traditional Studies -->
+        <article class="project-card" data-cat="animation" data-project="sketches">
+          <div class="thumb diptych">
+            <img src="assets/stills/char_warrior.jpg" alt="Character illustration pencil warrior" loading="lazy" />
+            <img src="assets/stills/char_dwarf.jpg" alt="Character illustration colored wizard" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">12</span>
+              <h3>Character &amp; Anatomy Studies</h3>
+            </div>
+            <span class="card-cat">Ink &middot; Graphite &middot; Pre-Production</span>
+          </div>
+        </article>
+
+        <!-- 13 100 Hours Competition -->
+        <article class="project-card" data-cat="animation" data-project="hundredhrs">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/hundred_hrs.jpg" alt="100 Hours Speed Thrills but Kills 3D animation" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">13</span>
+              <h3>Speed Thrills, But Kills</h3>
+            </div>
+            <span class="card-cat">100 Hours Competition &middot; Director</span>
+          </div>
+        </article>
+
+        <!-- 14 Toyota Glanza Reel (Triptych) -->
+        <article class="project-card" data-cat="commercial" data-project="glanza">
+          <div class="thumb triptych">
+            <img src="assets/stills/glanza_reveal.jpg" alt="Toyota Glanza red drape reveal" loading="lazy" />
+            <img src="assets/stills/glanza_delivery.jpg" alt="Toyota Glanza family delivery" loading="lazy" />
+            <img src="assets/stills/glanza_detail.jpg" alt="Toyota Glanza headlight detail" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">14</span>
+              <h3>Toyota Glanza &mdash; Delivery Film</h3>
+            </div>
+            <span class="card-cat">Automotive &middot; Client Reel &middot; 9:16</span>
+          </div>
+        </article>
+
+        <!-- 15 Production & Studio BTS -->
+        <article class="project-card" data-cat="cinematography" data-project="bts">
+          <div class="thumb diptych">
+            <img src="assets/stills/studio_desk.jpg" alt="Studio desk production shot" loading="lazy" />
+            <img src="assets/stills/pushpa_bts.jpg" alt="Green screen studio camera setup BTS" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">15</span>
+              <h3>On Set &amp; Studio BTS</h3>
+            </div>
+            <span class="card-cat">Production &middot; Camera &amp; Green Screen</span>
+          </div>
+        </article>
+
+        <!-- 16 Astronaut With Alien -->
+        <article class="project-card" data-cat="animation" data-project="astronaut">
+          <div class="thumb aspect-16-9">
+            <img src="assets/stills/astronaut_gif.jpg" alt="Astronaut with Alien 2D motion graphics" loading="lazy" />
+          </div>
+          <div class="card-meta">
+            <div>
+              <span class="card-idx">16</span>
+              <h3>Astronaut With Alien</h3>
+            </div>
+            <span class="card-cat">2D Motion Graphics &middot; Loop</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About & Experience -->
+    <section class="about" id="about">
+      <div class="about-grid">
+        <div class="about-left">
+          <span class="index-label">PROFILE</span>
+          <h2>Quiet frames.<br />Intentional motion.</h2>
+          <p class="lead">
+            I&rsquo;m <strong>Manvendra Singh Sisodia</strong>, working under the creative imprint <strong>manaverse</strong> in Bhopal, India. Over the past five years, I have worked across filmmaking, VFX compositing, 3D/2D animation, stop motion, and photography — directing competition films, crafting brand reels, and leading productions from storyboard through final grade.
+          </p>
+
+          <div class="skills-list">
+            <span>Filmmaking &amp; Direction</span>
+            <span>Cinematography &amp; Lighting</span>
+            <span>VFX Compositing (Nuke)</span>
+            <span>3D Modeling &amp; Texturing</span>
+            <span>2D / 3D Animation</span>
+            <span>Stop Motion &amp; Claymation</span>
+            <span>Photography</span>
+            <span>Brand &amp; Social Reels</span>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <span class="index-label">EXPERIENCE &amp; CREDENTIALS</span>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-date">2020 &mdash; 2025</span>
+              <div>
+                <h4>Multimedia Consultant &middot; Siachen Studios</h4>
+                <p>Built and managed digital visual identity for five years — spanning brand identity, banners, campaign visuals, and event media (Bhopal &middot; Freelance).</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-date">2022 &mdash; 2026</span>
+              <div>
+                <h4>B.F.A. in Animation &middot; Gold Medalist</h4>
+                <p>Career Design School &middot; Raja Mansingh Tomar Music &amp; Arts University, Gwalior. Studio lighting, camera craft, claymation, 2D/3D animation, and short films.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-date">ADVFX PLUS</span>
+              <div>
+                <h4>Team Lead &amp; Director &middot; MAAC</h4>
+                <p>Directed animated films for the <strong>24 FPS International Awards</strong> and the <strong>100 Hours</strong> national competition. Worked as compositor, 3D modeler, and texture artist.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-date">COLLABORATIONS</span>
+              <div>
+                <h4>Brand Work, Events &amp; Features</h4>
+                <p>Reels with <strong>B.M.W. Motorrad (Indore)</strong> &amp; <strong>Bansal AutoExpo (Bhopal)</strong> &middot; VFX artist at <strong>Bhopal Creator Summit 25</strong> &middot; Featured by <strong>Madhya Pradesh Tourism</strong> on World Photography Day &middot; <strong>Google Maps Local Guide</strong> Top Photographer (2024&ndash;2026) &middot; <strong>Samsung Galaxy S23 Masterclass 2023 (Delhi)</strong> sharing the stage with Nitin Arora.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="langs">
+            <span class="index-label">LANGUAGES</span>
+            <p>English &nbsp;&middot;&nbsp; Hindi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="contact" id="contact">
+      <div class="contact-inner">
+        <span class="index-label">INQUIRIES &amp; BOOKINGS</span>
+        <h2>Let&rsquo;s build something<br />worth watching.</h2>
+
+        <div class="contact-links">
+          <div class="contact-row">
+            <a href="mailto:manvendrasisodiya77@gmail.com" class="contact-main">manvendrasisodiya77@gmail.com</a>
+            <button class="copy-btn" id="copyEmail" data-email="manvendrasisodiya77@gmail.com">Copy</button>
+          </div>
+          <div class="contact-row">
+            <a href="tel:+919111161600" class="contact-sub">+91 91111 61600</a>
+            <span class="sep">&middot;</span>
+            <span class="contact-sub">Bhopal, Madhya Pradesh, India</span>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a href="https://www.instagram.com/manaverse77" target="_blank" rel="noopener">Instagram &middot; @manaverse77 &nearr;</a>
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Manvendra%20Singh%20Sisodia" target="_blank" rel="noopener">LinkedIn &middot; Manvendra Singh Sisodia &nearr;</a>
+        </div>
+
+        <div class="footer-base">
+          <img src="assets/manaverse_logo.png" alt="manaverse" class="footer-logo" />
+          <span>&copy; 2026 manaverse &mdash; Manvendra Singh Sisodia</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Minimal Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">CLOSE &times;</button>
+    <div class="lb-content">
+      <div class="lb-media">
+        <img id="lbImg" src="" alt="" />
+        <button class="lb-nav prev" id="lbPrev" aria-label="Previous still">&larr;</button>
+        <button class="lb-nav next" id="lbNext" aria-label="Next still">&rarr;</button>
+      </div>
+      <div class="lb-info">
+        <span class="index-label" id="lbMeta"></span>
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+        <div class="lb-footer">
+          <span id="lbCounter">1 / 1</span>
+          <a href="https://www.instagram.com/manaverse77" target="_blank" rel="noopener" class="btn-link">View more on Instagram &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
